@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Node / extension build output
+node_modules/
+extension/out/
+dist/
+build/
+
+# Env / secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Python backend, if you add one
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

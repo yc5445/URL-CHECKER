@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Link Hover Info",
+  "version": "1.0.0",
+  "description": "Show URL information when hovering over a link.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
